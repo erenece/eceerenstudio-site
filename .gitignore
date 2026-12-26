@@ -1,0 +1,15 @@
+node_modules
+.next
+.env*
+!.env.example
+*.mov
+videolar/
+
+# Kişisel notlar: bilgisayarda kalır. Site herkese açık yayınlandığı için GitHub'a gitmez
+CLAUDE.md
+DURUM.md
+docs/
+.claude/
+
+# Drive'daki medya klasörüne bağlantı
+/medya
